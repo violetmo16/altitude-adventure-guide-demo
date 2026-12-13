@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Altitude Adventure Guide demo</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-act="skip">Skip to main content</a>
+<header id="header"></header>
+<main id="main" tabindex="-1"></main>
+<footer id="footer"></footer>
+
+<button type="button" class="chat" aria-label="Live chat"><img src="assets/icons/chat.svg" width="24" height="24" alt=""></button>
+<button type="button" class="demo-reset" data-act="reset-open">Reset demo</button>
+
+<dialog id="drawer" class="drawer"></dialog>
+
+<dialog id="reset" class="confirm" aria-labelledby="reset-title">
+  <h2 id="reset-title">Reset the demo?</h2>
+  <p>This clears the trip, checklist, preferences and saved jacket, and takes you back to the first homepage.</p>
+  <div class="confirm-actions">
+    <button type="button" class="btn outline" data-act="reset-cancel">Keep my progress</button>
+    <button type="button" class="btn primary" data-act="reset-confirm">Reset demo</button>
+  </div>
+</dialog>
+
+<div id="toasts" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/views.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
